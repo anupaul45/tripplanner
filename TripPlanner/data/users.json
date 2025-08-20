@@ -1,0 +1,32 @@
+[
+    {
+        "username": "DD",
+        "password": "12345",
+        "email": "dd@gmail.com",
+        "state": "Haryana",
+        "address": "#H.no 12312, Sunny Enclave,Haryana",
+        "culture": "Modern",
+        "travel_type": "Religious",
+        "budget": "Economy"
+    },
+    {
+        "username": "Daizy",
+        "password": "12345",
+        "email": "daizy@gmail.com",
+        "state": "Himachal",
+        "address": "#H.no 12312, model town, Solan",
+        "culture": "Mixed",
+        "travel_type": "Couple",
+        "budget": "Luxury"
+    },
+    {
+        "username": "Anu",
+        "password": "12345",
+        "email": "anu@gmail.com",
+        "state": "UP",
+        "address": "22- village- Sudhail, Saharanpur",
+        "culture": "Mixed",
+        "travel_type": "Family",
+        "budget": "Luxury"
+    }
+]

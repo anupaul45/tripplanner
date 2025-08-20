@@ -1,0 +1,218 @@
+{
+  "Religious": [
+    {
+      "name": "Golden Temple",
+      "location": "Amritsar, Punjab",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e",
+      "description": "A radiant golden oasis where free langar feeds millions with love. ✨🫓",
+      "rating": 4.8
+    },
+    {
+      "name": "Kashi Vishwanath Temple",
+      "location": "Varanasi, UP",
+      "image": "https://images.unsplash.com/photo-1603618092694-4c0b5e7b8a0c",
+      "description": "Where Shiva’s energy electrifies the ghats and Ganges whispers ancient mantras. 🔱🌊",
+      "rating": 4.7
+    },
+    {
+      "name": "Tirupati Balaji",
+      "location": "Andhra Pradesh",
+      "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5",
+      "description": "The world’s richest temple where devotees hike hills for divine laddoos. 🏔️🍬",
+      "rating": 4.9
+    },
+    {
+      "name": "Vaishno Devi",
+      "location": "Jammu & Kashmir",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "A Himalayan pilgrimage where faith moves mountains (and your stamina!). ⛰️🙏",
+      "rating": 4.8
+    },
+    {
+      "name": "Somnath Temple",
+      "location": "Gujarat",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "The ‘Eternal Shrine’ rising from Arabian Sea waves like a phoenix. 🌅🛕",
+      "rating": 4.6
+    },
+    {
+      "name": "Meenakshi Temple",
+      "location": "Madurai, TN",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "A Dravidian masterpiece where gods party in technicolor stone. 🎨🏛️",
+      "rating": 4.7
+    },
+    {
+      "name": "Ajmer Sharif Dargah",
+      "location": "Rajasthan",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Sufi vibes, rose petals, and qawwalis that touch the soul. 🌹🎶",
+      "rating": 4.5
+    },
+    {
+      "name": "Shirdi Sai Baba Temple",
+      "location": "Maharashtra",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Where ‘Sabka Malik Ek’ echoes through endless queues of faith. 🕊️🙌",
+      "rating": 4.4
+    },
+    {
+      "name": "Kamakhya Temple",
+      "location": "Guwahati, Assam",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Mystical tantra hub where the goddess ‘menstruates’ (yes, really!). 🌸🔮",
+      "rating": 4.6
+    },
+    {
+      "name": "Dakshineswar Kali Temple",
+      "location": "Kolkata, WB",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Ramakrishna’s spiritual playground by the Hooghly River. 🌊🕉️",
+      "rating": 4.3
+    }
+  ],
+  "Couple": [
+    {
+      "name": "Taj Mahal",
+      "location": "Agra, UP",
+      "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523",
+      "description": "Shah Jahan’s marble love letter that glows like a diamond at sunrise. 💎🌅",
+      "rating": 4.9
+    },
+    {
+      "name": "Udaipur (City of Lakes)",
+      "location": "Rajasthan",
+      "image": "https://images.unsplash.com/photo-1532386233008-35e7d2c31114",
+      "description": "Romantic boat rides under palace-lit skies – straight out of a Bollywood song! 🎶💑",
+      "rating": 4.7
+    },
+    {
+      "name": "Goa Beaches (Palolem)",
+      "location": "Goa",
+      "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+      "description": "Sandy toes, candlelit shacks, and sunsets that deserve a slow clap. 👏🌊",
+      "rating": 4.6
+    },
+    {
+      "name": "Munnar Tea Gardens",
+      "location": "Kerala",
+      "image": "https://images.unsplash.com/photo-1587474260826-4e06d1a1d6f9",
+      "description": "Where misty hills roll out green carpets for stolen kisses. ☕💋",
+      "rating": 4.5
+    },
+    {
+      "name": "Andaman Islands (Havelock)",
+      "location": "Andaman",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+      "description": "Crystal waters, beachside hammocks, and plankton that glow like your love. ✨🏝️",
+      "rating": 4.8
+    },
+    {
+      "name": "Coorg (Scotland of India)",
+      "location": "Karnataka",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Coffee plantations, foggy treks, and cozy homestays for two. ☕🌿",
+      "rating": 4.4
+    },
+    {
+      "name": "Shimla (Mall Road)",
+      "location": "Himachal Pradesh",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Toy train rides, snowball fights, and hot cocoa with mountain views. 🚂⛄",
+      "rating": 4.3
+    },
+    {
+      "name": "Pondicherry (French Quarter)",
+      "location": "Puducherry",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Bougainvillea-lined streets, croissants, and sunrise kayaking. 🥐🌅",
+      "rating": 4.5
+    },
+    {
+      "name": "Alleppey Houseboats",
+      "location": "Kerala",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Float through emerald backwaters with coconut curry and zero worries. 🚤🌴",
+      "rating": 4.7
+    },
+    {
+      "name": "Mussoorie (Honeymoon Point)",
+      "location": "Uttarakhand",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Where clouds serenade your balcony and chai tastes like romance. ☁️❤️",
+      "rating": 4.2
+    }
+  ],
+  "Family": [
+    {
+      "name": "Imagicaa Theme Park",
+      "location": "Mumbai, Maharashtra",
+      "image": "https://images.unsplash.com/photo-1551632436-cbf8dd35ad3c",
+      "description": "India’s Disneyland substitute – rollercoasters, water slides, and sugar rushes! 🎢🍬",
+      "rating": 4.3
+    },
+    {
+      "name": "Wonderla Bangalore",
+      "location": "Karnataka",
+      "image": "https://images.unsplash.com/photo-1570737209815-5fcd5a4d7356",
+      "description": "Screams, giggles, and gravity-defying rides for all ages. 🎡🤪",
+      "rating": 4.4
+    },
+    {
+      "name": "Jim Corbett Safari",
+      "location": "Uttarakhand",
+      "image": "https://images.unsplash.com/photo-1596124579925-6631a077daf2",
+      "description": "Jungle jeep rides where tigers photobomb your family album. 🐅📸",
+      "rating": 4.6
+    },
+    {
+      "name": "Lonavala (Bhushi Dam)",
+      "location": "Maharashtra",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Waterfalls, chikki stalls, and monsoon picnics with mountain views. ☔🏞️",
+      "rating": 4.2
+    },
+    {
+      "name": "Ranthambore Safari",
+      "location": "Rajasthan",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Spot tigers, ruins, and peacocks showing off their feathers. 🦚🏰",
+      "rating": 4.5
+    },
+    {
+      "name": "Mysuru Palace",
+      "location": "Karnataka",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Gold-plated ceilings, light shows, and royal selfie spots. 📸👑",
+      "rating": 4.4
+    },
+    {
+      "name": "Ooty Toy Train",
+      "location": "Tamil Nadu",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Chug through blue mountains with kids hanging out the windows! 🚂💨",
+      "rating": 4.3
+    },
+    {
+      "name": "Science City, Ahmedabad",
+      "location": "Gujarat",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Robots, space exhibits, and mind-bending science fun. 🤖🚀",
+      "rating": 4.1
+    },
+    {
+      "name": "Kerala Backwaters (Houseboat Stay)",
+      "location": "Kerala",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Float past palm trees, eat banana-leaf meals, and spot kingfishers. 🚤🌴",
+      "rating": 4.7
+    },
+    {
+      "name": "Sikkim (Tsomgo Lake)",
+      "location": "Sikkim",
+      "image": "https://images.unsplash.com/photo-1631451095765-2c9161fc7342",
+      "description": "Snowy lakes, yak rides, and momos with Himalayan views. 🏔️🥟",
+      "rating": 4.6
+    }
+  ]
+}
